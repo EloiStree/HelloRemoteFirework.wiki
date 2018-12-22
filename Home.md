@@ -8,6 +8,7 @@
 - [Getting Stated With HC 06](http://forcetronic.blogspot.com/2014/08/getting-started-with-hc-06-bluetooth.html)
 - [PDF GUuide 2BT](http://homepages.ihug.com.au/~npyner/Arduino/GUIDE_2BT.pdf)
 - [Bluetooth Electronics](https://play.google.com/store/apps/details?id=com.keuwl.arduinobluetooth&rdid=com.keuwl.arduinobluetooth)
+- [Bluetooth Terminal](https://play.google.com/store/apps/details?id=Qwerty.BluetoothTerminal&hl=en&rdid=Qwerty.BluetoothTerminal)
 - [Buy HC06](https://www.amazon.co.uk/HC-06-Wireless-Bluetooth-Transceiver-Module-as-shown/dp/B01DXBJXIC/ref=as_li_ss_tl?ie=UTF8&qid=1524437339&sr=8-1&keywords=HC-06+(JY-MCU)&linkCode=sl1&tag=davidjwatts04-21&linkId=09648aaee24dbf049cc4ac74be1bfdb4)
 - [Unity Android & Microcontrollers](https://assetstore.unity.com/packages/tools/input-management/android-microcontrollers-bluetooth-16467)
 
@@ -21,7 +22,7 @@
 ### HC 06
  https://youtu.be/ZdvKh3c_yoQ
   
-![HC 06](Image/HC06Controller.png)
+![HC 06](http://4.bp.blogspot.com/-518YQqTo57o/U-etCDO9qOI/AAAAAAAAAJQ/v3qmykpCWYE/s1600/Uno+and+HC06+Setup+1.png)
 
 http://forcetronic.blogspot.com/2014/08/getting-started-with-hc-06-bluetooth.html
 
@@ -42,7 +43,7 @@ https://youtu.be/W5okUciwFkI
 [Install Blue Term](https://play.google.com/store/apps/details?id=de.jentsch.blueterm&rdid=de.jentsch.blueterm) (Don't seem to work for me)   
 
 ### Sena
-[![Sena BTerm](Image/ipf6edz4krhxp17zc9l94fh1r8fruk51.jpg)](https://youtu.be/DI6Oda6fsSY?t=317)  
+[![Sena BTerm](https://img.youtube.com/vi/DI6Oda6fsSY/maxresdefault.jpg)](https://youtu.be/DI6Oda6fsSY?t=317)  
 https://youtu.be/DI6Oda6fsSY?t=317  
 [Sena BTerm](https://play.google.com/store/apps/details?
 id=com.sena.bterm)   
@@ -90,7 +91,86 @@ Basicly it is a interface ui that allow to send letter in the terminal from imag
 [![Default Alt](https://img.youtube.com/vi/7XdSGU_W4ho/maxresdefault.jpg)](https://youtu.be/7XdSGU_W4ho)  
 https://youtu.be/7XdSGU_W4ho
 
+![Default Alt](Image/0nydn35dkykgs4fvnakdubkxbpnoam8p.PNG)
 
+``` Cs
+/*
+ * Bluetooth HC-06 (SLAVE) control from your Android phone RSB May 2016
+ */
+#include "Arduino.h"
+#include <SoftwareSerial.h>
+
+// Instantiate our BT object. First value is RX pin, second value TX pin
+// NOTE: do NOT connect the RX directly to the Arduino unless you are using a
+// 3.3v board. In all other cases connect pin 4 to a 1K2 / 2K2 resistor divider
+/*
+ * ---- pin 6-----> |----1K2----| to HC06 RX |----2K2----| -----> GND
+ *
+ * See my video at www.youtube.com/c/RalphBacon for more details.
+ */
+SoftwareSerial BTserial(4, 6); // RX , TX
+
+// Our output indicator (could drive an opto-isolated relay)
+byte LEDpin = 8;
+
+// -----------------------------------------------------------------------------------
+// SET UP   SET UP   SET UP   SET UP   SET UP   SET UP   SET UP   SET UP   SET UP
+// -----------------------------------------------------------------------------------
+void setup() {
+
+	// LED output pin
+	pinMode(LEDpin, OUTPUT);
+
+	// Serial Windows stuff
+	Serial.begin(9600);
+	Serial.println("Set up complete");
+
+	// Set baud rate of HC-06 that you set up using the FTDI USB-to-Serial module
+	BTserial.begin(9600);
+}
+
+// -----------------------------------------------------------------------------------
+// MAIN LOOP     MAIN LOOP     MAIN LOOP     MAIN LOOP     MAIN LOOP     MAIN LOOP
+// -----------------------------------------------------------------------------------
+void loop() {
+
+	// If the HC-06 has some data (single char) for us, get it
+	if (BTserial.available() > 0) {
+
+		// Get the char
+		char data = (char) BTserial.read();
+
+		// Depending on value turn LED ON or OFF (or error message)
+		switch (data) {
+
+		case '1':
+			Serial.println("ON");
+			digitalWrite(LEDpin, HIGH);
+			BTserial.write("ON");
+			break;
+
+		case '0':
+			Serial.println("OFF");
+			digitalWrite(LEDpin, LOW);
+			BTserial.write("OFF");
+			break;
+
+		default:
+			Serial.print("NOT RECOGNISED: ");
+			Serial.println(data);
+			BTserial.print("Error!");
+		}
+	}
+}
+
+```
+Source: [Ralph S Bacon](https://youtu.be/7XdSGU_W4ho?t=1064)
+
+
+
+--------------
+## Step Terminal 
+[![Default Alt](Image/ab1fd5ng8rcgzn1v2lkmcpxyf7ljhbk8.PNG)](https://youtu.be/7XdSGU_W4ho?t=354)
 
 -----------
 
@@ -141,3 +221,4 @@ void loop() {
   delay(50);
 }
 ```
+
