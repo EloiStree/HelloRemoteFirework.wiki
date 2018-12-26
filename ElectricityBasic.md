@@ -23,12 +23,11 @@
 _*Not needed for this tutorial_
 
 # Formula
-A = Amp = 6.24 e- * 10^18 / second  
-V = Volt =  
+A = Amp = I = Intensity =  6.24 e- * 10^18 / second  
+V = Volt    
 - Generetate Force to move e- 
 - Difference in electrical potential
 
-I = Intensity =  
 J = Joules = Energy measure  
 C= coulomb = the amount of excess charge
 Ω = R = Ohm = Resistance  
