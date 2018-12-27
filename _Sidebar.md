@@ -1,5 +1,5 @@
 ## HC-06 Fireworks
-"Workshop to learn to us HC-06 Bluetooth under Unity by creating a fireworks launcher station"
+"Workshop to learn to use HC-06 Bluetooth under Unity by creating a fireworks launcher station"
 
 ## Learn basic
 - [Electronics](#)
