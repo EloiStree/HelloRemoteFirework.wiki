@@ -1,6 +1,6 @@
 ## Lead Acid Battery
 _For massive fireworks power_
-[![Default Alt](https://img.youtube.com/vi/lnqinNFiN_w/_maxresdefault.jpg)](https://youtu.be/lnqinNFiN_w)  
+[![Default Alt](https://img.youtube.com/vi/lnqinNFiN_w/maxresdefault.jpg)](https://youtu.be/lnqinNFiN_w)  
 https://youtu.be/lnqinNFiN_w
 
 [![Default Alt](https://images-na.ssl-images-amazon.com/images/I/71TSd0zTp0L._SL1500_.jpg)](#)
