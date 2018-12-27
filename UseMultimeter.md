@@ -1,1 +1,4 @@
-To Do
+- Check Multimeter fuse: https://youtu.be/I6XCDj7m2LA
+- How to use a multimeter: https://youtu.be/TdUK6RPdIrA
+- DVM68
+  -  FR: https://youtu.be/VWwBJSaXnko
