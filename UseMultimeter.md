@@ -4,7 +4,7 @@
 [![Default Alt](https://img.youtube.com/vi/TdUK6RPdIrA/maxresdefault.jpg)](https://youtu.be/TdUK6RPdIrA)  
 
 
-### Check batteries state state
+### Check batteries state
 https://youtu.be/TdUK6RPdIrA
 - [Theory](https://batteryuniversity.com/learn/article/how_to_measure_internal_resistance)
 
