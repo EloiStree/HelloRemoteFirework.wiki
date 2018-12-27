@@ -3,21 +3,22 @@
 
 
 ## Workshop
+### Learn the basics
+- [Electronics](ElectricityBasic)
+- [Arduino](ArduinoBasic)
+- [Dumb Ways To Die](DumbWaysToDie)
 
 ### Step by step
 
 
 ### Required
-
-## Learn the basics
-- [Electronics](ElectricityBasic)
-- [Arduino](ArduinoBasic)
-- [Dumb Ways To Die](DumbWaysToDie)
-
 #### Software
 - 
 #### Hardware
 - 
+#### Component
+- Slow Fuse:(Amaz)(#)
+- 0.2 mm wire:(Amaz)(#)
 
 ## Hack Your Xmas
 - [Event Detail ->](https://www.eventbrite.fr/e/billets-molengeek-iot-challenge-by-samsung-hackyourxmas-52403398977#)
