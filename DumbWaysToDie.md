@@ -1,4 +1,7 @@
 # Dumb ways to die
+[![Default Alt](https://img.youtube.com/vi/IJNR2EpS0jw/maxresdefault.jpg)](https://www.youtube.com/watch?v=IJNR2EpS0jw)  
+https://www.youtube.com/watch?v=IJNR2EpS0jw
+
 
 
 ## ⚡ "It's not the volts that kill you, it's the amps" ⚡
