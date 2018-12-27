@@ -14,16 +14,18 @@
 
 ### Required
 #### Software
-- d
+- 
 #### Hardware
-- d
+- 
 
 ## Hack Your Xmas
-- [Album](https://photos.app.goo.gl/cqFNwC4FjYjPFDhk9)
+- [Event Detail ->](https://www.eventbrite.fr/e/billets-molengeek-iot-challenge-by-samsung-hackyourxmas-52403398977#)
+- [Album ->](https://photos.app.goo.gl/cqFNwC4FjYjPFDhk9)
+- [R&D Xmas Notes](RDXmasNotes)
 - [Credit](HackYourXmasCredit)
 ------------
 # Patreon Only
 _http://eloistree.be_
-- [Download: HC-06 Firework](https://eloiexperiments.page.link/2019_01_01_hellohc06)
-- [Download: Hack Your Xmas Demo](https://eloiexperiments.page.link/2018_12_21_hackyourxmas)
+- [Download: HC-06 Firework ->](https://eloiexperiments.page.link/2019_01_01_hellohc06)
+- [Download: Hack Your Xmas Demo ->](https://eloiexperiments.page.link/2018_12_21_hackyourxmas)
 
