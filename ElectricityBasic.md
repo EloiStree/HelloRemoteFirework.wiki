@@ -8,8 +8,11 @@
 - [Power & Watts](https://youtu.be/VSpB3HivkhY)
 - [Capaciter*](https://youtu.be/5hFC9ugTGLs)
   - [Why use them ?](https://youtu.be/L6cgSxpGmDo?t=219)
-- [Series vs Parallel](https://youtu.be/XSukRnxGy5c)
-
+- Series vs Parallel
+  - [Circuit](https://youtu.be/XSukRnxGy5c)
+  - [Batteries](https://youtu.be/7t7Pps0rWnU) ([2](https://youtu.be/5lBDdcF6eAk))
+  - [Amp/H - Watt/H](https://youtu.be/cxkVxi9P0EA)
+  [![Default Alt](Image/1fr8cuooj92kdcfbrymktkkft5ik2jfp.PNG)](http://eloistree.com)
 
 ![Default Alt](Image/ltm0dnxy5kohjd5hr1v51mhlr2jkpyba.PNG)
 
@@ -19,6 +22,7 @@
 - [Capaciter Explosion*](https://youtu.be/YCSNWi3UHf4)
 - [Fun with Capaciter*](https://youtu.be/EoWMF3VkI6U)
 - [Circuit Analysis*](https://youtu.be/sqxzQkAdJm0)
+- [Datasheet](https://youtu.be/cxkVxi9P0EA?t=142)
 
 _*Not needed for this tutorial_
 
