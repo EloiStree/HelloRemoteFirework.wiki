@@ -5,8 +5,9 @@
 
 
 ### Check batteries state
-https://youtu.be/TdUK6RPdIrA
-- [Theory](https://batteryuniversity.com/learn/article/how_to_measure_internal_resistance)
+
+[![Default Alt](https://img.youtube.com/vi/HcikzMG7mMU/maxresdefault.jpg)](https://youtu.be/HcikzMG7mMU?t=217)   
+[Theory](https://batteryuniversity.com/learn/article/how_to_measure_internal_resistance)
 
 [Info](https://www.devonbuy.com/checking-battery-voltage-levels/) | Good | Middle | Bad
 :- | :-: | :-: | -:
@@ -17,8 +18,6 @@ https://youtu.be/TdUK6RPdIrA
 _Death =60% Weak 80%_
 
 
-[![Default Alt](https://img.youtube.com/vi/HcikzMG7mMU/maxresdefault.jpg)](https://youtu.be/HcikzMG7mMU?t=217)  
-https://youtu.be/HcikzMG7mMU?t=217
 
 ## Fuse
 ### Check if it is death
