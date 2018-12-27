@@ -18,8 +18,9 @@ https://youtu.be/_dvBcek5NUY
 https://youtu.be/544IMFzzZuA
 
 ### Reload 
+[![Default Alt](https://img.youtube.com/vi/WjMtEyvYX7s/maxresdefault.jpg)](https://youtu.be/WjMtEyvYX7s)  
 https://youtu.be/WjMtEyvYX7s
-_Don't do until it is death_
+
 
 ### Have fun
 - [Cut](https://youtu.be/Ls6gzMrNCRM?t=121)
