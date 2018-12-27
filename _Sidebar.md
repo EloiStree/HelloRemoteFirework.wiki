@@ -1,18 +1,19 @@
 ## HC-06 Fireworks
 "Workshop to learn to use HC-06 Bluetooth under Unity by creating a remote fireworks launcher station for safety and fun"
 
-## Learn basic
-- [Electronics](ElectricityBasic)
-- [Arduino](ArduinoBasic)
-- [Dumb Ways To Die](DumbWaysToDie)
 
 ## Workshop
-
 
 ### Step by step
 
 
 ### Required
+
+## Learn the basics
+- [Electronics](ElectricityBasic)
+- [Arduino](ArduinoBasic)
+- [Dumb Ways To Die](DumbWaysToDie)
+
 #### Software
 - 
 #### Hardware
