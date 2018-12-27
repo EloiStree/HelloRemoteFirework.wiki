@@ -3,7 +3,7 @@
 https://www.youtube.com/watch?v=IJNR2EpS0jw
 
 
-
+# By Electricity
 ## ⚡ "It's not the volts that kill you, it's the amps" ⚡
 [![Default Alt](https://img.youtube.com/vi/8xONZcBJh5A/mqdefault.jpg)](https://youtu.be/8xONZcBJh5A)  
 https://youtu.be/8xONZcBJh5A
@@ -24,6 +24,7 @@ https://youtu.be/DQJ8JX17J58
 https://youtu.be/hp97GjuULX8?t=5
 
 
+# By Explosion
 ### Safety first
 [![Default Alt](https://img.youtube.com/vi/64ZuaId67II/maxresdefault.jpg)](https://youtu.be/64ZuaId67II?t=30)  
 https://youtu.be/64ZuaId67II?t=30
