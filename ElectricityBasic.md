@@ -12,7 +12,8 @@
   - [Circuit](https://youtu.be/XSukRnxGy5c)
   - [Batteries](https://youtu.be/7t7Pps0rWnU) ([2](https://youtu.be/5lBDdcF6eAk))
   - [Amp/H - Watt/H](https://youtu.be/cxkVxi9P0EA)
-  [![Default Alt](Image/1fr8cuooj92kdcfbrymktkkft5ik2jfp.PNG)](http://eloistree.com)
+
+![Default Alt](Image/1fr8cuooj92kdcfbrymktkkft5ik2jfp.PNG)](#)
 
 ![Default Alt](Image/ltm0dnxy5kohjd5hr1v51mhlr2jkpyba.PNG)
 
