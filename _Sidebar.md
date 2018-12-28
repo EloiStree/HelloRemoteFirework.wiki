@@ -5,6 +5,7 @@
 ## Workshop
 - [Home](Home)
 - [Draft Xmas Note](HackYourXmasNotes)
+- [Draft HC-06 Note](HC-06 Fireworks Notes)
 - [Draft of the workshop](HelloHC06Fireworks)
 ### Learn the basics
 - [Electronics](ElectricityBasic) 
