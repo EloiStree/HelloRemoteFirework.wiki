@@ -1,5 +1,6 @@
-Come back the 2-3 January for the tutorial.  
-Contact me if you want to be ready for the 31 Jnauary 2019  
+Come back the 2-3 January for the tutorial first part.  
+Sorry to not be publicly ready for 2019 but I started the 21 December ;)    
+Contact me if you want to be ready for the 31 January 2019  
 
 ## V1
 [![Default Alt](https://img.youtube.com/vi/8gy29NxM48U/mqdefault.jpg)](https://www.youtube.com/watch?v=8gy29NxM48U&feature=youtu.be)  
