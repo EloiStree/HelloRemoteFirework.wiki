@@ -9,7 +9,6 @@
 ### Learn the basics
 - [Electronics](ElectricityBasic) 
   - R = V / I
-  - I = V / R 
   - P = V * I
 - [Arduino](ArduinoBasic)
 - [Dumb Ways To Die](DumbWaysToDie)
