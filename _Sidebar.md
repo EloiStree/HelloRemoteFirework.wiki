@@ -7,7 +7,10 @@
 - [Draft Xmas Note](HackYourXmasNotes)
 - [Draft of the workshop](HelloHC06Fireworks)
 ### Learn the basics
-- [Electronics](ElectricityBasic)
+- [Electronics](ElectricityBasic) 
+  - R = V / I
+  - I = V / R 
+  - P = V * I
 - [Arduino](ArduinoBasic)
 - [Dumb Ways To Die](DumbWaysToDie)
 - [Use a multimeter](UseMultimeter)
