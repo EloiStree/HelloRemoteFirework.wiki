@@ -13,6 +13,9 @@ https://youtu.be/8xONZcBJh5A
 - [![Default Alt](Image/ipjcbj2vn05by8nr1vsnrc3cd8dt2l2m.PNG)](https://youtu.be/8xONZcBJh5A?t=396)
 
 ## ElectroBoom
+### Fails Compilation
+[![Default Alt](https://img.youtube.com/vi/uBkwftJU30A/mqdefault.jpg)](https://youtu.be/uBkwftJU30A)  
+https://youtu.be/uBkwftJU30A
 ### Capacitor ;)
 [![Default Alt](https://img.youtube.com/vi/rr7bPmGTQUk/mqdefault.jpg)](https://youtu.be/rr7bPmGTQUk?t=28)  
 https://youtu.be/rr7bPmGTQUk?t=28
