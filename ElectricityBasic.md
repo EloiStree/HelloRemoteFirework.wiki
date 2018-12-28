@@ -72,3 +72,13 @@ Note
   - [7 000 000 V](https://youtu.be/DOMs7mYm_zs?t=233)
 - Tips & Tricks
   - [Ducktape](https://youtu.be/6DGZOi-K2sM?t=247) 
+
+
+###  Burn Resitance  
+- https://youtu.be/HhUiWLlx1oA
+- https://youtu.be/KtGL4yYHCj8 *** Really good
+  - https://youtu.be/G8cvRcHQW1E
+  - https://youtu.be/Gc1wVdbVI0E
+- https://www.youtube.com/results?search_query=resistor+electron+proton
+  - https://www.asc.ohio-state.edu/orban.14/physics1251_fall2016/conductor/conductor.html
+  - https://www.asc.ohio-state.edu/orban.14/physics1251_fall2016/conductor_mod/conductor.html
