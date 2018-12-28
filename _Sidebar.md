@@ -3,6 +3,7 @@
 
 
 ## Workshop
+ - [Home](Home)
 ### Learn the basics
 - [Electronics](ElectricityBasic)
 - [Arduino](ArduinoBasic)
