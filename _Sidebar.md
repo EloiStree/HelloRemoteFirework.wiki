@@ -3,7 +3,8 @@
 
 
 ## Workshop
- - [Home](Home)
+- [Home](Home)
+- [Draft Xmas Note](HackYourXmasNotes)
 ### Learn the basics
 - [Electronics](ElectricityBasic)
 - [Arduino](ArduinoBasic)
