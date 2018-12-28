@@ -2,7 +2,7 @@ Workshop under construction ;)
 Go see the index ->  
 Come back the 2-3 January for the tutorial.  
 Contact me if you want to be ready for the 31 Jnauary 2019  
-[![Default Alt](https://img.youtube.com/vi/8gy29NxM48U/_maxresdefault.jpg)](https://youtu.be/8gy29NxM48U)  
+[![Default Alt](https://img.youtube.com/vi/8gy29NxM48U/maxresdefault.jpg)](https://youtu.be/8gy29NxM48U)  
 https://youtu.be/8gy29NxM48U
 
 
