@@ -1,4 +1,8 @@
-/!\ * Country totally forbidden without a licence:  Ireland , Australia, Chile ,Republic of Ireland ,Norway
+# When HC06 Fireworks could be useful?
+WIP
+
+--------------
+/!\ * Country totally forbidden without a licence:  Ireland , Australia, Chile ,Republic of Ireland ,Norway /!\
 
 -------------
 Common: New Year , Chinese New Year 
