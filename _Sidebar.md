@@ -17,6 +17,9 @@
 1. [Fire Igniter](FireworksIgniterType)
 2. ...
 10. [Fire Multiple rockets](MultipleFireworks)  
+
+#### Bonus 
+- [Use a leap battery](LeadAcidBattery)
 ### Required
 #### Software
 - 
