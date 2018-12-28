@@ -5,15 +5,18 @@
 ## Workshop
 - [Home](Home)
 - [Draft Xmas Note](HackYourXmasNotes)
+- [Draft of the workshop](HelloHC06Fireworks)
 ### Learn the basics
 - [Electronics](ElectricityBasic)
 - [Arduino](ArduinoBasic)
 - [Dumb Ways To Die](DumbWaysToDie)
+- [Use a multimeter](UseMultimeter)
 
 ### Step by step
 
 1. [Fire Igniter](FireworksIgniterType)
-2.  
+2. ...
+10. [Fire Multiple rockets](MultipleFireworks)  
 ### Required
 #### Software
 - 
