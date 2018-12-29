@@ -1,5 +1,6 @@
 # Info
 - [Wikipedia](https://en.wikipedia.org/wiki/Fireworks)
+- Very good article on [firework basic(FR)](https://www.brulures.be/index.php/feu-artifice/fr/) !
 ## What is been a pro in firework
 >_This tutorial is for amators. Don't be a pro! I am not responsable of you taking the risk_  
 _On that said, how pro work ?_  
