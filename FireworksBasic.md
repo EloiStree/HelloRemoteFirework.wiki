@@ -9,15 +9,15 @@ https://youtu.be/9fELdiKPj_0
 
 ## Tear down
 ## Common
-[![Default Alt](https://img.youtube.com/vi/6y76pthXGV8/_mqdefault.jpg)](https://youtu.be/6y76pthXGV8)  
+[![Default Alt](https://img.youtube.com/vi/6y76pthXGV8/mqdefault.jpg)](https://youtu.be/6y76pthXGV8)  
 https://youtu.be/6y76pthXGV8
 
 ### Big one
-[![Default Alt](https://img.youtube.com/vi/j0T_59k6s1s/_mqdefault.jpg)](https://youtu.be/j0T_59k6s1s)  
+[![Default Alt](https://img.youtube.com/vi/j0T_59k6s1s/mqdefault.jpg)](https://youtu.be/j0T_59k6s1s)  
 https://youtu.be/j0T_59k6s1s
 
 
 ## Some shooting off
-[![Default Alt](https://img.youtube.com/vi/wXtj8yXnBGo/_mqdefault.jpg)](https://youtu.be/wXtj8yXnBGo)  
+[![Default Alt](https://img.youtube.com/vi/wXtj8yXnBGo/mqdefault.jpg)](https://youtu.be/wXtj8yXnBGo)  
 https://youtu.be/wXtj8yXnBGo
 
