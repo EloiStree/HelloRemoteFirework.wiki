@@ -25,9 +25,18 @@ https://youtu.be/j0T_59k6s1s
 
 
 ## Some shooting off
-
+## Kids
 [![Default Alt](https://img.youtube.com/vi/wXtj8yXnBGo/mqdefault.jpg)](https://youtu.be/wXtj8yXnBGo)  
 https://youtu.be/wXtj8yXnBGo
 
+## Comparaison
+[![Default Alt](https://img.youtube.com/vi/Je6Y4gkU-4Q/_maxresdefault.jpg)](https://youtu.be/Je6Y4gkU-4Q)  
+https://youtu.be/Je6Y4gkU-4Q
 
+### Rocket Master
+_ Pyrotechnic Guild International Convention Laporte Indiana 2016_
+[![Default Alt](https://img.youtube.com/vi/TVRsypIKCqk/mqdefault.jpg)](https://youtu.be/TVRsypIKCqk)  
+https://youtu.be/TVRsypIKCqk
+
+https://youtu.be/Je6Y4gkU-4Q
 
