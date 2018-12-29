@@ -30,7 +30,7 @@ https://youtu.be/j0T_59k6s1s
 https://youtu.be/wXtj8yXnBGo
 
 ## Comparaison
-[![Default Alt](https://img.youtube.com/vi/Je6Y4gkU-4Q/_maxresdefault.jpg)](https://youtu.be/Je6Y4gkU-4Q)  
+[![Default Alt](https://img.youtube.com/vi/Je6Y4gkU-4Q/maxresdefault.jpg)](https://youtu.be/Je6Y4gkU-4Q)  
 https://youtu.be/Je6Y4gkU-4Q
 
 ### Rocket Master
