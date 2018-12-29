@@ -14,7 +14,9 @@
 - [Arduino](ArduinoBasic)
 - [Dumb Ways To Die](DumbWaysToDie)
 - [Use a multimeter](UseMultimeter)
-- [Wikipedia: Fireworks ->](https://en.wikipedia.org/wiki/Fireworks)
+- [What is Fireworks ?](FireworksBasic)
+
+
 
 ### Step by step
 
@@ -39,8 +41,14 @@
 - [R&D Xmas Notes](RDXmasNotes)
 - [Credit](HackYourXmasCredit)
 ------------
-# Patreon Only
+## Patreon Only
 _http://eloistree.be_
 - [Download: HC-06 Firework ->](https://eloiexperiments.page.link/2019_01_01_hellohc06)
 - [Download: Hack Your Xmas Demo ->](https://eloiexperiments.page.link/2018_12_21_hackyourxmas)
 
+
+-----------
+## WIP
+- [Other tutorial](OtherTutorialOnTheWeb)
+- [Pro Fireworks Ways](ClassicFireworksFromProEquipment)
+- [Fun in the Danger Zone](FunInDangerZone)

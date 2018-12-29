@@ -14,6 +14,8 @@ https://youtu.be/NOuOZFLxoiU
 - [Inside it](https://youtu.be/6DGZOi-K2sM?t=84)
 
 ## MJG Firewire
+[![Default Alt](https://img.youtube.com/vi/x7IoCSf2pmU/mqdefault.jpg)](https://youtu.be/x7IoCSf2pmU)  
+https://youtu.be/x7IoCSf2pmU
 - [How to make it](https://youtu.be/Y-E5_Ddvq9Y)
 
 
