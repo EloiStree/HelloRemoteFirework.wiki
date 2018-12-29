@@ -33,7 +33,7 @@ https://youtu.be/wXtj8yXnBGo
 [![Default Alt](https://img.youtube.com/vi/Je6Y4gkU-4Q/maxresdefault.jpg)](https://youtu.be/Je6Y4gkU-4Q)  
 https://youtu.be/Je6Y4gkU-4Q
 
-### Rocket Master
+### Rocket Master demo
 _Pyrotechnic Guild International Convention Laporte Indiana 2016_  
 [![Default Alt](https://img.youtube.com/vi/TVRsypIKCqk/mqdefault.jpg)](https://youtu.be/TVRsypIKCqk)  
 https://youtu.be/TVRsypIKCqk
