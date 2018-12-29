@@ -2,6 +2,9 @@ Come back the 2-3 January for the tutorial first part.
 Sorry to not be publicly ready for 2019 but I started the 21 December ;)    
 Contact me if you want to be ready for the 31 January 2019  
 
+# Hello HC-06: Firworks exercice
+[![Default Alt](Image/y5jrmxp4ahvl64ihe5a7e33eoj0pdo3m.png)](http://eloistree.com)
+
 ## V1
 [![Default Alt](https://img.youtube.com/vi/8gy29NxM48U/mqdefault.jpg)](https://www.youtube.com/watch?v=8gy29NxM48U&feature=youtu.be)  
 https://www.youtube.com/watch?v=8gy29NxM48U
