@@ -14,7 +14,9 @@
 - [Arduino](ArduinoBasic)
 - [Dumb Ways To Die](DumbWaysToDie)
 - [Use a multimeter](UseMultimeter)
+- [What is Fireworks ?](FireworksBasic)
 - [Wikipedia: Fireworks ->](https://en.wikipedia.org/wiki/Fireworks)
+
 
 ### Step by step
 
