@@ -34,7 +34,7 @@ https://youtu.be/wXtj8yXnBGo
 https://youtu.be/Je6Y4gkU-4Q
 
 ### Rocket Master
-_ Pyrotechnic Guild International Convention Laporte Indiana 2016_
+_Pyrotechnic Guild International Convention Laporte Indiana 2016_  
 [![Default Alt](https://img.youtube.com/vi/TVRsypIKCqk/mqdefault.jpg)](https://youtu.be/TVRsypIKCqk)  
 https://youtu.be/TVRsypIKCqk
 
