@@ -9,7 +9,3 @@ https://youtu.be/XDm79lCyN4Q
 [![Default Alt](https://img.youtube.com/vi/NZg3sR8kWJs/maxresdefault.jpg)](https://youtu.be/NZg3sR8kWJs)  
 https://youtu.be/NZg3sR8kWJs
 
-## Rocket Master
-_ Pyrotechnic Guild International Convention Laporte Indiana 2016_
-[![Default Alt](https://img.youtube.com/vi/TVRsypIKCqk/mqdefault.jpg)](https://youtu.be/TVRsypIKCqk)  
-https://youtu.be/TVRsypIKCqk
