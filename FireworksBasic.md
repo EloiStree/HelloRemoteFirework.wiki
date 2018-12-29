@@ -40,3 +40,6 @@ https://youtu.be/TVRsypIKCqk
 
 https://youtu.be/Je6Y4gkU-4Q
 
+## Must watch: Safety first
+[![Default Alt](https://img.youtube.com/vi/T6h_Z57I8Ok/_mqdefault.jpg)](https://youtu.be/T6h_Z57I8Ok)  
+https://youtu.be/T6h_Z57I8Ok
