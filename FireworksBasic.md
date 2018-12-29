@@ -6,6 +6,13 @@ _On that said, how pro work ?_
 [![Default Alt](https://img.youtube.com/vi/9fELdiKPj_0/maxresdefault.jpg)](https://youtu.be/9fELdiKPj_0)  
 https://youtu.be/9fELdiKPj_0
 
+### How are they made ?
+[![Default Alt](https://img.youtube.com/vi/2nFzXl7Ylwc/_mqdefault.jpg)](https://youtu.be/2nFzXl7Ylwc)  
+https://youtu.be/2nFzXl7Ylwc
+### How are they triggered
+[![Default Alt](https://img.youtube.com/vi/YPAXDb1JABo/mqdefault.jpg)](https://youtu.be/YPAXDb1JABo)  
+https://youtu.be/YPAXDb1JABo
+
 
 ## Tear down
 ## Common
@@ -18,6 +25,9 @@ https://youtu.be/j0T_59k6s1s
 
 
 ## Some shooting off
+
 [![Default Alt](https://img.youtube.com/vi/wXtj8yXnBGo/mqdefault.jpg)](https://youtu.be/wXtj8yXnBGo)  
 https://youtu.be/wXtj8yXnBGo
+
+
 
