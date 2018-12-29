@@ -4,12 +4,10 @@ Welcome to this tutorial.
 
 If you want:
 
+- to learn how to use a HC-06 micro-controller.
 - to learn how to launch fireworks from a safe distance.
 - to learn how to launch fireworks at the same time.
-- to learn how to create pattern of fireworks launching.
 - to learn how to make multi-spot launching.
-- to learn how to use a HC-06 micro-controller.
-- to learn how to use a Relay. 
 
 You are at the right place.
 
@@ -22,6 +20,8 @@ Don't challenge yourself to the [Darwin Award](http://www.darwinawards.fr/)
 
 > This tutorial cool be use for criminal acts...  
  **Please don't**.
+> All country have firework restrictions and laws !  
+Please inform yourself on your country policy.
 
  ## Not covered by this tutorial
  - Learn how to use Arduino
@@ -33,13 +33,13 @@ Don't challenge yourself to the [Darwin Award](http://www.darwinawards.fr/)
    - What is electricity?
    - What is A, V, I, Ohm...?
    - What is a resistance?
-   - What is electic circuit?
+   - What is electric circuit?
 - Learn how to use Unity
   - Install Unity 
   - How to use Unity?
   - How to code in Unity?
-
-
+## Fireworks basic knowledge
+![Inside](http://sciencenordic.com/sites/default/files/imagecache/440x/rocket%20edit.jpg)
 ## Needed for this tutorial
 ### Software
 #### Android
