@@ -52,3 +52,5 @@ _http://eloistree.be_
 - [Other tutorial](OtherTutorialOnTheWeb)
 - [Pro Fireworks Ways](ClassicFireworksFromProEquipment)
 - [Fun in the Danger Zone](FunInDangerZone)
+- [Firework Youtubers](FireWorksYoutuber)
+- [HC06 Youtuber](HC06Youtuber)
