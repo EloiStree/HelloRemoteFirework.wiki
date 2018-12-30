@@ -59,3 +59,7 @@ https://youtu.be/t2MZrPQmC9A
  [Youtube Fails](https://www.youtube.com/results?search_query=firework+fail)
  [![Default Alt](https://img.youtube.com/vi/ZOdVUmmO2zk/maxresdefault.jpg)](https://youtu.be/ZOdVUmmO2zk?t=7)  
 https://youtu.be/ZOdVUmmO2zk?t=7
+
+
+
+![T](https://img-9gag-fun.9cache.com/photo/av88NEb_460svvp9.webm)
