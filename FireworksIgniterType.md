@@ -17,7 +17,7 @@ https://youtu.be/NOuOZFLxoiU
 [![Default Alt](https://img.youtube.com/vi/x7IoCSf2pmU/mqdefault.jpg)](https://youtu.be/x7IoCSf2pmU)  
 https://youtu.be/x7IoCSf2pmU
 - [How to make it](https://youtu.be/Y-E5_Ddvq9Y)  
-_/!\ Static electricity & magnetic field like phone can trigger it ([source](https://youtu.be/7rUdBOlJcFY?t=384))/!\_
+_! Static electricity & magnetic field like phone can trigger it ([source](https://youtu.be/7rUdBOlJcFY?t=384))!_
 
 ## Match Stick
 [![Default Alt](https://img.youtube.com/vi/duoxvqxASak/maxresdefault.jpg)](https://youtu.be/duoxvqxASak)  
