@@ -6,8 +6,8 @@ Contact me if you want to be ready for the 31 January 2019
 [![Default Alt](Image/y5jrmxp4ahvl64ihe5a7e33eoj0pdo3m.png)](http://eloistree.com)
 
 ## V1
-[![Default Alt](https://img.youtube.com/vi/8gy29NxM48U/maxresdefault.jpg)](https://www.youtube.com/watch?v=8gy29NxM48U&feature=youtu.be)  
-https://www.youtube.com/watch?v=8gy29NxM48U
+[![Default Alt](https://img.youtube.com/vi/8gy29NxM48U/mqdefault.jpg)]((https://www.youtube.com/watch?v=8gy29NxM48U&feature=youtu.be)  
+(https://www.youtube.com/watch?v=8gy29NxM48U&feature=youtu.be
 
 ## V2 
 [![Default Alt](https://img.youtube.com/vi/vKi7ApsxXcY/maxresdefault.jpg)](https://youtu.be/vKi7ApsxXcY)  
