@@ -14,4 +14,4 @@ https://youtu.be/gv5w4ROY3ws
 [![Default Alt](https://img.youtube.com/vi/LLFQ8sBWc80/mqdefault.jpg)](https://youtu.be/LLFQ8sBWc80)  
 https://youtu.be/LLFQ8sBWc80
 Tutorial
- - [What is a realy and how to use it ?](http://osoyoo.com/2017/08/28/arduino-lesson-1-channel-relay-module/)
+ - [What is a relay and how to use it ?](http://osoyoo.com/2017/08/28/arduino-lesson-1-channel-relay-module/)
