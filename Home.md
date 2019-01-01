@@ -13,6 +13,10 @@ https://www.youtube.com/watch?v=8gy29NxM48U
 [![Default Alt](https://img.youtube.com/vi/vKi7ApsxXcY/mqdefault.jpg)](https://youtu.be/vKi7ApsxXcY)  
 https://youtu.be/vKi7ApsxXcY
 
+## V3
+[![Default Alt](https://img.youtube.com/vi/oDRuQUy8J84/maxresdefault.jpg)](https://youtu.be/oDRuQUy8J84)  
+https://youtu.be/oDRuQUy8J84
+
 ______________
 - [Find my Xmas Note on the project](HackYourXmasNotes)
 - [Learn electric basics](ElectricityBasic)
