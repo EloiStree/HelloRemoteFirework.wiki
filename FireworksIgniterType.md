@@ -28,10 +28,10 @@ https://youtu.be/z0Sm64RIGgs
 
 
 ## Talon Vs MJG
-[![Default Alt](https://img.youtube.com/vi/eO1MwFC4iZI/_maxresdefault.jpg)](https://youtu.be/eO1MwFC4iZI)  
+[![Default Alt](https://img.youtube.com/vi/eO1MwFC4iZI/maxresdefault.jpg)](https://youtu.be/eO1MwFC4iZI)  
 https://youtu.be/eO1MwFC4iZI
 
 
 ### Slow Motion
-[![Default Alt](https://img.youtube.com/vi/n96KTTl8pE4/_maxresdefault.jpg)](https://youtu.be/n96KTTl8pE4)  
+[![Default Alt](https://img.youtube.com/vi/n96KTTl8pE4/maxresdefault.jpg)](https://youtu.be/n96KTTl8pE4)  
 https://youtu.be/n96KTTl8pE4
