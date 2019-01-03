@@ -7,7 +7,7 @@
 ## Hardware 
 - [Arduino Uno 10€](ArduinoUno)
 - [HC-06 3-15€](HC06)
-- [Multimeter 20-200€](Multimeter)ard)
+- [Multimeter 20-200€](Multimeter)
 - [Starter Kit: Cable / Resistor / Diode ... 25-50€](StarterKit)
 - [Crocodile Clip 15-30€](CrocodileClip)
 - [100W Resistor 4-6€](100WResist)
@@ -40,6 +40,6 @@
   - Wago Lever 0.5-2€
 ![Img](https://www.connexbox.com/media/catalog/product/cache/1/image/960x/9df78eab33525d08d6e5fb8d27136e95/2/2/222-415_2_.jpg?1475159753)
 ## Resource
-- [Power Bank](PowerBank)
+- [Power Bank 3-30€](PowerBank)
 
 _(1)_ Not necessary
