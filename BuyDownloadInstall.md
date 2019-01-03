@@ -16,12 +16,16 @@
 - [Multimeter](Multimeter)
 
 ## Software
+### Window
 - [Unity3D](Unity3D)
   - [Bluetooth Micro controller](AndroidBluetoothMicrocontroller)
 - [Arduino IDE](ArduinoUno)
-- [Putty](Putty)
-- _(1)_ http://fritzing.org/home/
-
+- [Putty / Serial](Putty)
+### Android
+- [Bluetooth Terminal](Bluetooth Terminal)
+- [Bluetooth Electronics](BluetoothElectronics)
+- [Resistor color Code](ReistorColorCode)
+- [Electronic toolbox](ElectronicToolbox)
 ## Product
 - Fireworks
   - Firecracker  
@@ -29,10 +33,14 @@
   - Small Rocket  
 ![Img](https://www.fireworkshellas.com/gallery/Images/newFotos/EM1026.jpg)
 - Igniter
-  - Slow cord
-  - Talon
-  - MJG
-
+  - Talon (10-25€)
+  - MJG (4-20€)
+  - Slow cord (4-10€)
+- Cable connector strip
+  - connector stip
+![Img](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4nqI4_FmbEZaMQUdFmjULqnauZm-dMs_4SyInxu2vhfiWptwA)
+  - Wago Lever
+![Img](https://www.connexbox.com/media/catalog/product/cache/1/image/960x/9df78eab33525d08d6e5fb8d27136e95/2/2/222-415_2_.jpg?1475159753)
 ## Resource
 
 
