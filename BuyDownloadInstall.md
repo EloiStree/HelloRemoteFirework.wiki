@@ -36,9 +36,7 @@
   - Slow cord (4-10€)
 - Cable connector strip
   - connector strip 2€
-![Img](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4nqI4_FmbEZaMQUdFmjULqnauZm-dMs_4SyInxu2vhfiWptwA)
   - Wago Lever 0.5-2€
-![Img](https://www.connexbox.com/media/catalog/product/cache/1/image/960x/9df78eab33525d08d6e5fb8d27136e95/2/2/222-415_2_.jpg?1475159753)
 ## Resource
 - [Power Bank 3-30€](PowerBank)
 
