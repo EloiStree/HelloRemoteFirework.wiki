@@ -1,7 +1,7 @@
 # What is project is composed of
 ## Component
-- [Resistive cutter cable](ReistiveCutterCable)
-- [Lithum Ion Battery](LithumIonBattery)
+- [Resistive cutter cable ](ReistiveCutterCable)
+- [9V Lithum Ion Battery 25€](LithumIonBattery)
 - [Relay](Relay)
 - [Breadboard](Breadboor)
 ## Hardware 
