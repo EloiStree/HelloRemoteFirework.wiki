@@ -7,7 +7,6 @@
 - [Starter Kit: Cable / Resistor / Diode ...](StarterKit)
 - [Crocodile Clip](CrocodileClip)
 - [100W Resistor](100WResistor)
-  - https://www.amazon.fr/gp/product/B01LYBTL2Q/ref=oh_aui_detailpage_o03_s00?ie=UTF8&psc=1
 ## Hardware 
 - [Arduino Uno](ArduinoUno)
 - [HC-06](HC06)
