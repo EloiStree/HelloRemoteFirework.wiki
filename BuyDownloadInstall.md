@@ -1,9 +1,7 @@
 # What is project is composed of
 ## Component
 - [Resistive cutter cable](ReistiveCutterCable)
-  - https://www.amazon.co.uk/43905-Hot-Spiral-Cutter-Replacement-Resistive/dp/B00BO86HYU/ref=sr_1_2?ie=UTF8&qid=1546491574&sr=8-2&keywords=polystyrene+cut
 - [Lithum Ion Battery](LithumIonBattery)
-  - https://www.amazon.fr/gp/product/B07BRKJV3J/ref=oh_aui_detailpage_o06_s01?ie=UTF8&psc=1
 - [Relay](Relay)
 - [Breadboard](Breadboard)
 - [Starter Kit: Cable / Resistor / Diode ...](StarterKit)
