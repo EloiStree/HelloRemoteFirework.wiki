@@ -20,10 +20,11 @@
 - [Arduino IDE](ArduinoUno)
 - [Putty / Serial](Putty)
 ### Android
-- [Bluetooth Terminal](Bluetooth Terminal)
+- [Bluetooth Terminal](BluetoothTerminal)
 - [Bluetooth Electronics](BluetoothElectronics)
 - [Resistor color Code](ReistorColorCode)
 - [Electronic toolbox](ElectronicToolbox)
+- [HC-06 Fireworks](HC06Fireworks)
 ## Product
 - Fireworks
   - Firecracker  
