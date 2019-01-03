@@ -27,13 +27,12 @@
 #### Bonus 
 - [Use a leap battery](LeadAcidBattery)
 ### Required
+[Hardware & Component](BuyDownloadInstall)
 #### Software
-- 
-#### Hardware
-- 
-#### Component
-- Slow Fuse:(Amaz)(#)
-- 0.2 mm Kanthal wire:(Amaz)(#)
+- [Unity3D](Unity3D)
+  - [Bluetooth / Microcontroller](AndroidBluetoothMicrocontroller)
+- [Arduino IDE](ArduinoUno)
+- [Putty](Putty)
 
 ## Album
 - [Xmas](https://photos.app.goo.gl/cqFNwC4FjYjPFDhk9)
