@@ -1,9 +1,9 @@
 # What is project is composed of
 ## Component
-- [Resistive cutter cable ](ReistiveCutterCable)
+- [Resistive cutter cable 15€](ReistiveCutterCable)
 - [9V Lithum Ion Battery 25€](LithumIonBattery)
-- [Relay](Relay)
-- [Breadboard](Breadboor)
+- [Relay 5-15€](Relay)
+- [Breadboard kit 15€](Breadboard)
 ## Hardware 
 - [Arduino Uno 10€](ArduinoUno)
 - [HC-06 3-15€](HC06)
