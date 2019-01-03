@@ -13,11 +13,13 @@
 ## Hardware 
 - [Arduino Uno](ArduinoUno)
 - [HC-06](HC06)
+- [Multimeter](Multimeter)
 
 ## Software
 - [Unity3D](Unity3D)
   - [Bluetooth Micro controller](AndroidBluetoothMicrocontroller)
 - [Arduino IDE](ArduinoUno)
+- [Putty](Putty)
 - _(1)_ http://fritzing.org/home/
 
 ## Product
