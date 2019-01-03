@@ -24,7 +24,10 @@
 
 ## Product
 - Fireworks
-  - Firecracker
+  - Firecracker  
+![Img](https://s3-us-west-2.amazonaws.com/images.dailyhive.com/20160531113341/firecrackers-984x500.jpg)
+  - Small Rocket  
+![Img](https://www.fireworkshellas.com/gallery/Images/newFotos/EM1026.jpg)
 - Igniter
   - Slow cord
   - Talon
