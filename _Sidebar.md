@@ -9,8 +9,6 @@
 - [Draft of the workshop](HelloHC06Fireworks)
 ### Learn the basics
 - [Electronics](ElectricityBasic) 
-  - R = V / I
-  - P = V * I
 - [Arduino](ArduinoBasic)
 - [Dumb Ways To Die](DumbWaysToDie)
 - [Use a multimeter](UseMultimeter)
