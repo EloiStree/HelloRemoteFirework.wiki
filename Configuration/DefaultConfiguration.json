@@ -2,20 +2,52 @@
     "m_userName": "Eloi Strée",
     "m_platformsAvailable": [
         {
-            "m_name": "4 Pins",
+            "m_name": "1: HC 06 n1	98:D3:51:F9:4A:26",
+            "m_macId": {
+                "m_macAddress": "98:D3:51:F9:4A:26"
+            }
+        },{
+            "m_name": "2: HC 06 n2	98:D3:71:F9:7C:A8",
+            "m_macId": {
+                "m_macAddress": "98:D3:71:F9:7C:A8"
+            }
+        },{
+            "m_name": "3: HC 06 n3	98:D3:11:F8:1C:A1",
+            "m_macId": {
+                "m_macAddress": "98:D3:11:F8:1C:A1"
+            }
+        },{
+            "m_name": "4: HC 06 n4	98:D3:51:F9:48:80",
+            "m_macId": {
+                "m_macAddress": "98:D3:51:F9:48:80"
+            }
+        },{
+            "m_name": "5: HC 06 n5	98:D3:71:F9:7B:44",
             "m_macId": {
                 "m_macAddress": "98:D3:71:F9:7B:44"
             }
+        },{
+            "m_name": "42: HC 05 42	98:D3:34:91:2C:9E",
+            "m_macId": {
+                "m_macAddress": "98:D3:34:91:2C:9E"
+            }
+        },
+		{
+            "m_name": "69: HC 06 Hack 69	98:D3:21:F4:8C:24",
+            "m_macId": {
+                "m_macAddress": "98:D3:21:F4:8C:24"
+            }
         },
         {
-            "m_name": "10 Pins",
+            "m_name": "2501: HC 05 2501	98:D3:21:F7:3B:8D",
             "m_macId": {
-                "m_macAddress": "98:D3:51:F9:4A:26"
+                "m_macAddress": "98:D3:21:F7:3B:8D"
             }
         }
     ],
     "m_triggerableActionsGroup": [
         {
+		    "m_id":"14654064064064652132",
             "m_oneWordName": "10 -> 4 Border",
             "m_description": "Laucnh Border Rocket",
             "m_actions": [
@@ -50,6 +82,7 @@
             ]
         },
         {
+		    "m_id":"14654064064064652133",
             "m_oneWordName": "4 Weirdo",
             "m_description": "Laucnh Border Rocket",
             "m_actions": [
