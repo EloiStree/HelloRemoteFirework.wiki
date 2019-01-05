@@ -18,8 +18,11 @@
 ### Step by step
 
 1. [Fire Igniter](FireworksIgniterType)
-2. ...
-10. [Fire Multiple rockets](MultipleFireworks)  
+2. [Power to Ignite](PowerToIgnate)
+  - [Fire Multiple rockets](MultipleFireworks)  
+3. [Bluetooth Triggering](BluetoothTriggering)
+4. [Unity3D To Bluetooth](Unity3DToHC06)
+5. [Control from far distance](4GConfiguration)
 
 ### Required
 [Hardware & Component](BuyDownloadInstall)
