@@ -9,8 +9,6 @@
 - [Draft of the workshop](HelloHC06Fireworks)
 ### Learn the basics
 - [Electronics](ElectricityBasic) 
-  - R = V / I
-  - P = V * I
 - [Arduino](ArduinoBasic)
 - [Dumb Ways To Die](DumbWaysToDie)
 - [Use a multimeter](UseMultimeter)
@@ -27,17 +25,20 @@
 #### Bonus 
 - [Use a leap battery](LeadAcidBattery)
 ### Required
+[Hardware & Component](BuyDownloadInstall)
 #### Software
-- 
-#### Hardware
-- 
-#### Component
-- Slow Fuse:(Amaz)(#)
-- 0.2 mm Kanthal wire:(Amaz)(#)
+- [Unity3D](Unity3D)
+  - [Bluetooth / Microcontroller](AndroidBluetoothMicrocontroller)
+- [Arduino IDE](ArduinoUno)
+- [Putty](Putty)
+
+## Album
+- [Xmas](https://photos.app.goo.gl/cqFNwC4FjYjPFDhk9)
+- [New Year](https://photos.app.goo.gl/mXtbiEnCYiT23LMb7)
+
 
 ## Hack Your Xmas
 - [Event Detail ->](https://www.eventbrite.fr/e/billets-molengeek-iot-challenge-by-samsung-hackyourxmas-52403398977#)
-- [Album ->](https://photos.app.goo.gl/cqFNwC4FjYjPFDhk9)
 - [R&D Xmas Notes](RDXmasNotes)
 - [Credit](HackYourXmasCredit)
 ------------
