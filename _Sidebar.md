@@ -1,7 +1,6 @@
 ## HC-06 Fireworks
 "Workshop to learn to use HC-06 Bluetooth under Unity by creating a remote fireworks launcher station for safety and fun"
 
-
 ## Workshop
 - [Home](Home)
 - [Draft Xmas Note](HackYourXmasNotes)
@@ -22,8 +21,6 @@
 2. ...
 10. [Fire Multiple rockets](MultipleFireworks)  
 
-#### Bonus 
-- [Use a leap battery](LeadAcidBattery)
 ### Required
 [Hardware & Component](BuyDownloadInstall)
 #### Software
@@ -44,8 +41,8 @@
 ------------
 ## Patreon Only
 _http://eloistree.be_
-- [Download: HC-06 Firework ->](https://eloiexperiments.page.link/2019_01_01_hellohc06)
-- [Download: Hack Your Xmas Demo ->](https://eloiexperiments.page.link/2018_12_21_hackyourxmas)
+- [HC-06 Firework ->](https://eloiexperiments.page.link/2019_01_01_hellohc06)
+- [Hack Your Xmas Demo ->](https://eloiexperiments.page.link/2018_12_21_hackyourxmas)
 
 
 -----------
@@ -55,3 +52,4 @@ _http://eloistree.be_
 - [Fun in the Danger Zone](FunInDangerZone)
 - [Firework Youtubers](FireWorksYoutuber)
 - [HC06 Youtuber](HC06Youtuber)
+- [Use a leap battery](LeadAcidBattery)
