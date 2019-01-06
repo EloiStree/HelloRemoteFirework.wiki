@@ -8,11 +8,11 @@
 ### Android
 
 ### Window
-[![Default Alt](https://img.youtube.com/vi/E-1w7dL3Cps/_maxresdefault.jpg)](https://youtu.be/E-1w7dL3Cps?t=359)  
+[![Default Alt](https://img.youtube.com/vi/E-1w7dL3Cps/maxresdefault.jpg)](https://youtu.be/E-1w7dL3Cps?t=359)  
 https://youtu.be/E-1w7dL3Cps?t=359
 - [Connect To Window Manually](https://youtu.be/Ezcw0AHb4U0)
 #### Set up Command
-[![Default Alt](https://img.youtube.com/vi/Iyd4gX0AR54/_maxresdefault.jpg)](https://youtu.be/Iyd4gX0AR54?t=338)  
+[![Default Alt](https://img.youtube.com/vi/Iyd4gX0AR54/maxresdefault.jpg)](https://youtu.be/Iyd4gX0AR54?t=338)  
 https://youtu.be/Iyd4gX0AR54?t=338
 
 
