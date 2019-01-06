@@ -1,9 +1,13 @@
-Come back the 2-3 January for the tutorial first part.  
-Sorry to not be publicly ready for 2019 but I started the 21 December ;)    
-Contact me if you want to be ready for the 31 January 2019  
+This experiment has be tested on the 1er January 2019 on the field.
+I am planning to restart working on it between May & June 2019 to make a tutorial for those how want to use it for the summer celebration.  
+  
+If you want to stay tuned, feel free to subscribe:
+- https://www.reddit.com/r/EloiExperiments
+- https://eloiprojectlink.page.link/2018_12_21_hackyourxmas  
+Contact me if you want to be ready for the summer.
 
 # Hello HC-06: Firworks exercice
-[![Default Alt](Image/y5jrmxp4ahvl64ihe5a7e33eoj0pdo3m.png)](http://eloistree.com)
+
 
 ## V1
 [![Default Alt](https://img.youtube.com/vi/8gy29NxM48U/mqdefault.jpg)](https://www.youtube.com/watch?v=8gy29NxM48U)  
