@@ -10,7 +10,7 @@ Contact me if you want to be ready for the summer.
 # Hello HC-06: Firworks exercice
 
 ## All started by a question
-> The use of HC-06 seem to be a good skill to learn... Is it ?  
+> The use of HC-06 with Unity3D seem to be a good skill to learn... Is it ?  
 
 *The answer is **YES**! Definitively: yes.*
 
