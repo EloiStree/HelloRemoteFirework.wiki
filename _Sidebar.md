@@ -30,7 +30,6 @@
 - [Unity3D](Unity3D)
   - [Bluetooth / Microcontroller](AndroidBluetoothMicrocontroller)
 - [Arduino IDE](ArduinoUno)
-- [Putty](Putty)
 
 ## Album
 - [Xmas](https://photos.app.goo.gl/cqFNwC4FjYjPFDhk9)
