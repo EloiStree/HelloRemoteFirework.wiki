@@ -1,0 +1,1 @@
+## How to use Unity3D package to trigger the HC-06
