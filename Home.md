@@ -10,11 +10,14 @@ Contact me if you want to be ready for the summer.
 # Hello HC-06: Firworks exercice
 
 ## All started by a question
+> The use of HC-06 seem to be a good skill to learn... Is it ?  
+
+*The answer is YES! Definitively: yes.*
+
 [![Default Alt](https://img.youtube.com/vi/W5okUciwFkI/maxresdefault.jpg)](https://youtu.be/W5okUciwFkI)  
 [Buy / Download](https://assetstore.unity.com/packages/tools/input-management/android-microcontrollers-bluetooth-16467)
 
-> Use HC-06 seem to be a good skill to learn... Is it ?
-The answer is YES! Definitively: yes.
+
 
 ## V1
 [![Default Alt](https://img.youtube.com/vi/8gy29NxM48U/mqdefault.jpg)](https://www.youtube.com/watch?v=8gy29NxM48U)  
