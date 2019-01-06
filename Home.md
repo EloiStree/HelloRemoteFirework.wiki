@@ -3,7 +3,8 @@ I am planning to restart working on it between May & June 2019 to make a tutoria
   
 If you want to stay tuned, feel free to subscribe:
 - https://www.reddit.com/r/EloiExperiments
-- https://eloiprojectlink.page.link/2018_12_21_hackyourxmas  
+- https://eloiprojectlink.page.link/2018_12_21_hackyourxmas    
+
 Contact me if you want to be ready for the summer.
 
 # Hello HC-06: Firworks exercice
