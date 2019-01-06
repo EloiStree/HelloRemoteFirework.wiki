@@ -1,5 +1,5 @@
 This experiment has be tested on the 1er January 2019 on the field.
-I am planning to restart working on it between May & June 2019 to make a tutorial for those how want to use it for the summer celebration.  
+I am planning to restart working on it between May & June 2019 to make a tutorial for those how want to use it for the summer celebrations.  
   
 If you want to stay tuned, feel free to subscribe:
 - https://www.reddit.com/r/EloiExperiments
