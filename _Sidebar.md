@@ -3,9 +3,6 @@
 
 ## Workshop
 - [Home](Home)
-- [Draft Xmas Note](HackYourXmasNotes)
-- [Draft HC-06 Note](HC06FireworksNote)
-- [Draft of the workshop](HelloHC06Fireworks)
 ### Learn the basics
 - [Electronics](ElectricityBasic) 
 - [Arduino](ArduinoBasic)
@@ -45,9 +42,22 @@
 - [Event Detail ->](https://www.eventbrite.fr/e/billets-molengeek-iot-challenge-by-samsung-hackyourxmas-52403398977#)
 - [R&D Xmas Notes](RDXmasNotes)
 - [Credit](HackYourXmasCredit)
+----------
+# Draft
+- [Draft Xmas Note](HackYourXmasNotes)
+- [Draft HC-06 Note](HC06FireworksNote)
+- [Draft of the workshop](HelloHC06Fireworks)
+## Look for:...
+- [Hello HC06](https://www.youtube.com/watch?v=Iyd4gX0AR54&list=PLFAQMlaJo92K0k4YKAiYOLfknGS2fe_w-)
+- [Firework fail](https://www.youtube.com/watch?v=g1wUNzSxue0&list=PLFAQMlaJo92KXTxpXGZvOh0_N23-2b7kV)
+- [Safety Fireworks](https://www.youtube.com/watch?v=HW_f_Cr0NNo&list=PLFAQMlaJo92JsEMMAqA4IY4hM9PljgsB0)
+- [Ignite firework](https://www.youtube.com/watch?v=z0Sm64RIGgs&list=PLFAQMlaJo92J2XMUZMIYld1wlE4EN5d2Y)
+
 ------------
 ## Patreon Only
 _http://eloistree.be_
 - [Hack Your Xmas Demo ->](https://eloiprojectlink.page.link/2018_12_21_hackyourxmas)
+
+
 
 
