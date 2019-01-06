@@ -13,8 +13,6 @@
 - [Use a multimeter](UseMultimeter)
 - [What is Fireworks ?](FireworksBasic)
 
-
-
 ### Step by step
 
 - [Fire Igniter](FireworksIgniterType)
@@ -23,6 +21,13 @@
 - [Bluetooth Triggering](BluetoothTriggering)
 - [Unity3D To Bluetooth](Unity3DToHC06)
 - [Control from far distance](4GConfiguration)
+### Work in progress
+- [Other tutorial](OtherTutorialOnTheWeb)
+- [Pro Fireworks Ways](ClassicFireworksFromProEquipment)
+- [Fun in the Danger Zone](FunInDangerZone)
+- [Firework Youtubers](FireWorksYoutuber)
+- [HC06 Youtuber](HC06Youtuber)
+- [Use a leap battery](LeadAcidBattery)
 
 ### Required
 [Hardware & Component](BuyDownloadInstall)
@@ -32,8 +37,8 @@
 - [Arduino IDE](ArduinoUno)
 
 ## Album
-- [Xmas](https://photos.app.goo.gl/cqFNwC4FjYjPFDhk9)
-- [New Year](https://photos.app.goo.gl/mXtbiEnCYiT23LMb7)
+- [Demo at the Xmas hackathon](https://photos.app.goo.gl/cqFNwC4FjYjPFDhk9)
+- [Test at the New Year](https://photos.app.goo.gl/mXtbiEnCYiT23LMb7)
 
 
 ## Hack Your Xmas
@@ -46,11 +51,3 @@ _http://eloistree.be_
 - [Hack Your Xmas Demo ->](https://eloiprojectlink.page.link/2018_12_21_hackyourxmas)
 
 
------------
-## WIP
-- [Other tutorial](OtherTutorialOnTheWeb)
-- [Pro Fireworks Ways](ClassicFireworksFromProEquipment)
-- [Fun in the Danger Zone](FunInDangerZone)
-- [Firework Youtubers](FireWorksYoutuber)
-- [HC06 Youtuber](HC06Youtuber)
-- [Use a leap battery](LeadAcidBattery)
