@@ -47,6 +47,7 @@
 - [Draft HC-06 Note](HC06FireworksNote)
 - [Draft of the workshop](HelloHC06Fireworks)
 ## Look for:...
+_Some Youtube playlists on the subject I was studying for this experiment_
 - [Hello HC06](https://www.youtube.com/watch?v=Iyd4gX0AR54&list=PLFAQMlaJo92K0k4YKAiYOLfknGS2fe_w-)
 - [Firework fail](https://www.youtube.com/watch?v=g1wUNzSxue0&list=PLFAQMlaJo92KXTxpXGZvOh0_N23-2b7kV)
 - [Safety Fireworks](https://www.youtube.com/watch?v=HW_f_Cr0NNo&list=PLFAQMlaJo92JsEMMAqA4IY4hM9PljgsB0)
