@@ -43,8 +43,7 @@
 ------------
 ## Patreon Only
 _http://eloistree.be_
-- [HC-06 Firework ->](https://eloiexperiments.page.link/2019_01_01_hellohc06)
-- [Hack Your Xmas Demo ->](https://eloiexperiments.page.link/2018_12_21_hackyourxmas)
+- [Hack Your Xmas Demo ->](https://eloiprojectlink.page.link/2018_12_21_hackyourxmas)
 
 
 -----------
