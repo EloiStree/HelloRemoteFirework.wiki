@@ -1,4 +1,4 @@
-# What is project is composed of
+# What this project is composed of
 ## Component
 - [Resistive cutter cable 15€](ReistiveCutterCable)
 - [9V Lithum Ion Battery 25€](LithumIonBattery)
