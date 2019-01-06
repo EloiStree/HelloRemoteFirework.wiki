@@ -8,7 +8,7 @@ If you want to stay tuned, feel free to subscribe:
 Contact me if you want to be ready for the summer.
 
 # Hello HC-06: Firworks exercice
-
+[![Banner of the project](https://raw.githubusercontent.com/wiki/EloiStree/2018_12_21_HelloHC06/Image/y5jrmxp4ahvl64ihe5a7e33eoj0pdo3m.png)](https://raw.githubusercontent.com/wiki/EloiStree/2018_12_21_HelloHC06/Image/y5jrmxp4ahvl64ihe5a7e33eoj0pdo3m.png)
 ## All started by a question
 > The use of HC-06 with Unity3D seem to be a good skill to learn... Is it ?  
 
