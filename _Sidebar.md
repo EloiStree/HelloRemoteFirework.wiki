@@ -40,7 +40,6 @@
 
 ## Hack Your Xmas
 - [Event Detail ->](https://www.eventbrite.fr/e/billets-molengeek-iot-challenge-by-samsung-hackyourxmas-52403398977#)
-- [R&D Xmas Notes](RDXmasNotes)
 - [Credit](HackYourXmasCredit)
 ----------
 # Draft
