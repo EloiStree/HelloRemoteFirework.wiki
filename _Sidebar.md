@@ -1,6 +1,6 @@
 ## HC-06 Fireworks
 "Workshop to learn to use HC-06 Bluetooth under Unity by creating a remote fireworks launcher station for safety and fun"
-[![Default Alt](https://img.youtube.com/vi/LpK_XaDKtxs/_maxresdefault.jpg)](https://youtu.be/LpK_XaDKtxs)  
+[![Default Alt](https://img.youtube.com/vi/LpK_XaDKtxs/maxresdefault.jpg)](https://youtu.be/LpK_XaDKtxs)  
 [EN](https://youtu.be/LpK_XaDKtxs) - [FR](https://youtu.be/RwZCdfHIJs0)
 
 ## Workshop
