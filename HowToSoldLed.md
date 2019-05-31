@@ -12,4 +12,6 @@ How to solder: https://youtu.be/dO08hmtKw4o
 10 tips: https://youtu.be/FTYDSCUUDSQ  
 
 
-How to clean tip: https://youtu.be/JADI1N-K9Yc
+How to clean tip: 
+- https://youtu.be/JADI1N-K9Yc
+- https://youtu.be/2VlvjdaMARM
