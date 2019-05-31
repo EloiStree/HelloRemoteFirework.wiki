@@ -12,6 +12,9 @@
 - [Use a multimeter](UseMultimeter)
 - [What is Fireworks ?](FireworksBasic)
 
+Additionnal:
+- [How to Sold led?](HowToSoldLed)
+
 ### Step by step
 
 - [Fire Igniter](FireworksIgniterType)
