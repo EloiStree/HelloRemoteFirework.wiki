@@ -1,6 +1,7 @@
 ## No idea what is electricity
-![Idea of it](https://user-images.githubusercontent.com/20149493/78451207-67f39a00-7684-11ea-8cff-fda05270f03b.png)
 [_By Afrotechmods_](https://www.youtube.com/user/Afrotechmods/videos)  
+
+![Idea of it](https://user-images.githubusercontent.com/20149493/78451207-67f39a00-7684-11ea-8cff-fda05270f03b.png)
 [![Default Alt](https://img.youtube.com/vi/8gvJzrjwjds/maxresdefault.jpg)](https://www.youtube.com/watch?v=8gvJzrjwjds)  
 - [Amp](https://www.youtube.com/watch?v=8gvJzrjwjds)
 - [Voltage](https://youtu.be/TBt-kxYfync)
